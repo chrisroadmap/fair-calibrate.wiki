@@ -54,3 +54,12 @@ Same as v1.0, except:
 - Ocean heat content from AR6 WG1 (1971-2018), linear.
 - two step constraining procedure used: first RMSE of less than 0.16K, then 6-variable distribution fitting.
 - Aerosol ERF, ERFari and ERFaci as in AR6 WG1
+
+
+# References
+- Friedlingstein et al. 2022: https://doi.org/10.5194/essd-14-4811-2022
+- Leach et al. 2021: https://doi.org/10.5194/gmd-14-3007-2021
+- Smith et al. 2021a: https://doi.org/10.1029/2020JD033622
+- Smith et al. 2021b: https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_FGD_Chapter07_SM.pdf
+- Thornhill et al. 2021a: https://doi.org/10.5194/acp-21-853-2021
+- Thornhill et al. 2021b: https://doi.org/10.5194/acp-21-1105-2021
