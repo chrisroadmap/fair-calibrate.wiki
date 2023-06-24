@@ -9,6 +9,12 @@
 
 Document major and minor versions here.
 
+## v1.2
+
+As v1.1 with following fixes and improvements:
+- CO2 is 2014 and 2015 time bound average for accurate comparison with 2014 mid-year AR6 assessment.
+- emissions-driven SSP2-4.5 constraint has been dropped (TBC: add in concentration-driven?)
+
 ## v1.1
 
 As v1.0 with following fixes and improvements:
@@ -30,6 +36,9 @@ As v1.0 with following fixes and improvements:
 
 # Constraint/emissions versions
 Document micro versions here.
+
+## AR6_updated (v1.2.0)
+Same constraints/emissions as v1.0, except SSP2-4.5 emissions driven future warming constraint removed
 
 ## GCP_2022 (v1.1.1)
 Same constraints/emissions as v1.0.2.
