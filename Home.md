@@ -9,7 +9,7 @@
 
 Document major and minor versions here.
 
-## v1.2
+## v1.2 - in development
 
 As v1.1 with following fixes and improvements:
 - CO2 is 2014 and 2015 time bound average for accurate comparison with 2014 mid-year AR6 assessment.
