@@ -9,11 +9,9 @@
 
 Document major and minor versions here.
 
-## v1.2 - in development
-
-As v1.1 with following fixes and improvements:
-- CO2 is 2014 and 2015 time bound average for accurate comparison with 2014 mid-year AR6 assessment.
-- emissions-driven SSP2-4.5 constraint has been dropped (TBC: add in concentration-driven?)
+## v1.2
+- Volcanic forcing uses IGCC until 2022
+- Temperature uses IGCC until 2022
 
 ## v1.1
 
@@ -38,7 +36,13 @@ As v1.0 with following fixes and improvements:
 Document micro versions here.
 
 ## AR6_updated (v1.2.0)
-Same constraints/emissions as v1.0, except SSP2-4.5 emissions driven future warming constraint removed
+Same constraints/emissions as v1.0, except:
+- RMSE constraint is now 0.17°C (up from 0.16°C).
+- RMSE constraint compares the observed GMST (on midyears) to the modelled temperature (at the year ends). The rationale is that the forcing has had chance to act on modelled temperatures at year n+1.
+- CO2 constraint is updated to 2022 (from IGCC), and uses the average of the 2022 and 2023 timebounds.
+- emissions-driven SSP2-4.5 constraint has been dropped.
+- Ocean heat content constraint updated to 2020 (from 2018), using IGCC
+- Temperature constraint uses 2003-2022 from IGCC (updated from 1995-2014 from AR6)
 
 ## GCP_2022 (v1.1.1)
 Same constraints/emissions as v1.0.2.
