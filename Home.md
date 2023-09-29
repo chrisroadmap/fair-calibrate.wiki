@@ -12,6 +12,7 @@ Document major and minor versions here.
 ## v1.2
 - Volcanic forcing uses IGCC until 2022
 - Temperature uses IGCC until 2022
+- Output calibration field names have been updated to make it clear which part of the model it belongs to
 
 ## v1.1
 
