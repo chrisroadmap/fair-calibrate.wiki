@@ -12,6 +12,9 @@ Document major and minor versions here.
 ## v1.2
 - Volcanic forcing uses IGCC until 2022
 - Temperature uses IGCC until 2022
+- Slight updates to forcing scaling for asymmetric distributions to make them skewnormal rather than halfnormal
+- Quantile mapping from 4xCO2 ERF derived from models to the CO2 ERF scaling factor (rather than trial and error estimate)
+- Issue fixed with calculation of TCRE
 - Output calibration field names have been updated to make it clear which part of the model it belongs to
 
 ## v1.1
