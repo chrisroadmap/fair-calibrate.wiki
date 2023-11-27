@@ -9,7 +9,12 @@
 
 Document major and minor versions here.
 
+## v1.3
+
+- Fix for the BC on snow distribution which was wrong in v1.2.
+
 ## v1.2
+
 - Volcanic forcing uses IGCC until 2022
 - Temperature uses IGCC until 2022
 - Slight updates to forcing scaling for asymmetric distributions to make them skewnormal rather than halfnormal
@@ -38,6 +43,14 @@ As v1.0 with following fixes and improvements:
 
 # Constraint/emissions versions
 Document micro versions here.
+
+## AR6-updated (v1.3.1)
+Same as v1.2.0, implementing the BC on snow distribution fix.
+
+## AR6-updated_no-contrails_unfix-nox (v1.3.0)
+Version suitable for AR6 database assessment. Same constraints/emissions as v1.2.0, except:
+- contrails are removed from past and future as in AR6 NOx emissions from aviation are not available
+- the correction for NOx being the wrong units has been reversed, to allow calibration/contraint on AR6 database emissions where biogenic NOx emissions are not available
 
 ## AR6_updated (v1.2.0)
 Same constraints/emissions as v1.0, except:
