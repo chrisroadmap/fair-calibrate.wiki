@@ -9,6 +9,10 @@
 
 Document major and minor versions here.
 
+## v1.4
+
+TO DO
+
 ## v1.3
 
 - Fix for the BC on snow distribution which was wrong in v1.2.
@@ -43,6 +47,22 @@ As v1.0 with following fixes and improvements:
 
 # Constraint/emissions versions
 Document micro versions here.
+
+## all-2023 (earmarked v1.4.4 release)
+
+## 2015-constraints (earmarked v1.4.3 release)
+
+## aubry (earmarked v1.4.2 release)
+
+## all-2022 (v1.4.1)
+- GCP CO2, PRIMAP-hist other GHGs, GFED+CEDS SLCFs, inverted concentrations for Montreal gases
+- no aviation ERF effect (for consistency with WG3)
+- IGCC 2022 climate constraints based on ssp245
+
+## AR6-updated_no-contrails (v1.4.0)
+- RCMIP historical emissions (with corrected NOx)
+- no aviation ERF effect (for consistency with WG3)
+- IGCC 2022 climate constraints based on ssp245
 
 ## AR6-updated (v1.3.1)
 Same as v1.2.0, implementing the BC on snow distribution fix.
