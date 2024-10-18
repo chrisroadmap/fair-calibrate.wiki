@@ -11,7 +11,7 @@ Document major and minor versions here.
 
 ## v1.4
 
-TO DO
+- Prior bumped to 1.6 million
 
 ## v1.3
 
@@ -48,15 +48,27 @@ As v1.0 with following fixes and improvements:
 # Constraint/emissions versions
 Document micro versions here.
 
-## all-2023 (earmarked v1.4.4 release)
+## ~all-2023 (earmarked v1.4.4 release)~
 - GCP CO2 (to 2023), CEDS now to 2022, all other emissions as in all-2022
 - harmonization done to 2022 for non-CO2 species, 2023 for CO2
 - GMST constraint to 2023 and recent warming period to 2004-2023
 - CO2 concentrations constraint in 2023
 
-## 2015-constraints (earmarked v1.4.3 release)
+## ~2015-constraints (earmarked v1.4.3 release)~
 
-## aubry (earmarked v1.4.2 release)
+
+## AR6-updated_no-contrails_aubry-volcanic_2lm (v1.4.3)
+
+As v1.4.2 with
+- two layer model rather than three
+- smaller posterior (421 members) since fewer runs were passing RMSE step
+
+## AR6-updated_no-contrails_aubry-volcanic (v1.4.2)
+
+As v1.4.0 with
+- volcanic efficacy set to 1.0
+- volcanic time series from CMIP6
+- no solar trend, only solar amplitude
 
 ## all-2022 (v1.4.1)
 - GCP CO2 (to 2022), PRIMAP-hist v2.5.1 other GHGs (to 2022), GFED+CEDS SLCFs (2022, except CEDS which is 2019 and COVID-extended), inverted concentrations for Montreal gases
