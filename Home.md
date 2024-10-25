@@ -56,6 +56,11 @@ Document micro versions here.
 
 ## ~2015-constraints (earmarked v1.4.3 release)~
 
+## AR6-updated_no-contrails_eclipse (v1.4.4)
+As v1.4.0 with
+- methane and short-lived forcers emissions from ECLIPSE from 1990 onwards
+- volcanic efficacy set to 1.0
+- no solar trend, only solar amplitude
 
 ## AR6-updated_no-contrails_aubry-volcanic_2lm (v1.4.3)
 
